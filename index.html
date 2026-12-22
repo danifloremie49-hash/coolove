@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Flore Mie Dani portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="Portfolio website for Flore Mie D. Dani, an accountancy virtual assistant offering bookkeeping, payroll preparation, invoice checks, reports and admin support. Sections slide in from the left and right as you scroll. Deep green and gold design with her photo, services, experience, tools and contact details.">
-<meta name="description" content="Flore Mie D. Dani, Accountancy virtual assistant. Bookkeeping, payroll prep, invoice checks, reports and admin support for remote clients.">
+<meta name="claude:search" content="Portfolio website for Flore Mie D. Dani, an accounting virtual assistant offering bookkeeping, payroll preparation, invoice checks, reports and admin support. Sections slide in from the left and right as you scroll. Deep green and gold design with her photo, services, experience, tools and contact details.">
+<meta name="description" content="Flore Mie D. Dani, accounting virtual assistant. Bookkeeping, payroll prep, invoice checks, reports and admin support for remote clients.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&display=swap">
@@ -220,6 +220,73 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
   .js [data-from="left"]{transform:translateX(-40px)}
   .js [data-from="right"]{transform:translateX(40px)}
 }
+
+/* ---------- Sample work ---------- */
+:root{--ok:#1F7A4D;--warn:#9A5B00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ok:#6FD9A3;--warn:#F2BC63}}
+:root[data-theme="dark"]{--ok:#6FD9A3;--warn:#F2BC63}
+.works{display:grid;grid-template-columns:290px minmax(0,1fr);gap:26px;margin-top:44px;align-items:start}
+.wtabs{display:grid;gap:10px;min-width:0}
+.wtab{text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer;display:grid;gap:4px}
+.wtab strong{font:700 1.02rem var(--font-display)}
+.wtab span{color:var(--muted);font-size:.9rem;line-height:1.4}
+.wtab:hover{border-color:var(--accent)}
+.wtab[aria-selected="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.wpanels{min-width:0}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(0,0,0,.35);animation:docin .45s ease}
+@keyframes docin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.doc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;border-bottom:1px solid var(--line);background:var(--bg)}
+.doc-title{font:700 1.05rem var(--font-display)}
+.badge{font:700 .7rem var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.doc-body{padding:8px 20px 20px;overflow-x:auto}
+.tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93rem;font-variant-numeric:tabular-nums}
+.tbl th{font:700 .72rem var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:14px 10px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:11px 10px;border-bottom:1px dashed var(--line);vertical-align:middle}
+.tbl .n{text-align:right;white-space:nowrap}
+.tbl td:first-child{white-space:nowrap}
+.tbl .strong{font-weight:700}
+.tbl tfoot td{font-weight:700;border-bottom:0;border-top:2px solid var(--ink);padding-top:13px}
+.tbl tfoot tr.net td{border-top:0;color:var(--accent);padding-top:4px}
+.pill{display:inline-block;font:700 .75rem/1 var(--font-body);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.pill.ok{color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.pill.warn{color:var(--warn);background:color-mix(in srgb,var(--warn) 16%,transparent)}
+.sumline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 0 6px}
+.muted{color:var(--muted);font-size:.9rem}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:16px}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.kpi small{display:block;font:700 .72rem var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.kpi b{display:block;font:700 1.3rem var(--font-display);margin-top:6px;overflow-wrap:anywhere}
+.kpi span{display:block;font-size:.85rem;color:var(--muted);margin-top:2px}
+.kpi.hi{background:var(--accent-soft);border-color:transparent}
+.kpi.hi b{color:var(--accent)}
+.sub{font:700 .78rem var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:24px 0 12px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:130px minmax(0,1fr) 110px;gap:12px;align-items:center;font-size:.92rem}
+.bl{min-width:0}
+.bt{height:12px;border-radius:99px;background:var(--bg);overflow:hidden;border:1px solid var(--line)}
+.bt i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.bv{text-align:right;font-variant-numeric:tabular-nums}
+.doc-foot{padding:16px 20px;border-top:1px solid var(--line);background:var(--bg);color:var(--muted);font-size:.95rem}
+.doc-foot b{display:block;color:var(--ink);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.swipe{display:none;color:var(--muted);font-size:.85rem;margin-top:10px}
+.services .tl .box{background:var(--bg)}
+@media (max-width:900px){
+  .works{grid-template-columns:minmax(0,1fr)}
+  .wtabs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px}
+  .wtab{flex:0 0 auto;min-width:210px;max-width:240px;scroll-snap-align:start}
+}
+@media (max-width:700px){
+  .kpis{grid-template-columns:1fr}
+  .bar{grid-template-columns:minmax(0,1fr) 96px;grid-template-areas:"l v" "t t";gap:6px 12px}
+  .bl{grid-area:l}.bv{grid-area:v}.bt{grid-area:t}
+  .swipe{display:block}
+  .doc-head{padding:14px 16px}.doc-body{padding:6px 16px 16px}.doc-foot{padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){.doc{animation:none}}
+
+/* ---------- Scroll progress line (bottom of header) ---------- */
+.topbar::before{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}
+.topbar::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:#F4E285;box-shadow:0 0 10px rgba(244,226,133,.55);transform:scaleX(var(--p,0));transform-origin:left center}
 </style>
 
 </head>
@@ -231,6 +298,7 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
       <ul>
         <li><a href="#help">How I help</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#samples">Samples</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#tools">Tools</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -379,7 +447,39 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
   </div>
 </section>
 
-<section class="sec" id="experience">
+<section class="sec" id="samples">
+  <div class="wrap">
+    <span class="label" data-from="left">Sample work</span>
+    <h2 data-from="right">See the kind of work you will get</h2>
+    <p class="lede" data-from="left">These examples use made-up names and figures. They show how I organize, check and present your financial records. Client work stays confidential.</p>
+    <div class="works">
+      <div class="wtabs" role="tablist" aria-label="Sample work" data-from="left"><button class="wtab" role="tab" id="tab0" aria-selected="true" aria-controls="panel0" tabindex="0" type="button"><strong>Bookkeeping ledger</strong><span>Every entry recorded and checked.</span></button><button class="wtab" role="tab" id="tab1" aria-selected="false" aria-controls="panel1" tabindex="-1" type="button"><strong>Payroll summary</strong><span>Pay records prepared and totaled.</span></button><button class="wtab" role="tab" id="tab2" aria-selected="false" aria-controls="panel2" tabindex="-1" type="button"><strong>Monthly report</strong><span>Income, expenses and net at a glance.</span></button><button class="wtab" role="tab" id="tab3" aria-selected="false" aria-controls="panel3" tabindex="-1" type="button"><strong>Invoice and receipt check</strong><span>Problems caught before they cost you.</span></button></div>
+      <div class="wpanels" data-from="right" style="--d:.1s"><div class="doc" role="tabpanel" id="panel0" aria-labelledby="tab0">
+<div class="doc-head"><span class="doc-title">Monthly ledger</span><span class="badge">Sample data</span></div>
+<div class="doc-body"><table class="tbl"><thead><tr><th>Date</th><th>Description</th><th>Account</th><th class="n">Debit</th><th class="n">Credit</th><th>Check</th></tr></thead>
+<tbody><tr><td>Nov 03</td><td>Office supplies</td><td>Supplies</td><td class="n">₱3,450.00</td><td class="n"></td><td><span class="pill ok">Matched</span></td></tr><tr><td>Nov 05</td><td>Client payment, Invoice 1001</td><td>Sales</td><td class="n"></td><td class="n">₱48,000.00</td><td><span class="pill ok">Matched</span></td></tr><tr><td>Nov 08</td><td>Internet bill</td><td>Utilities</td><td class="n">₱2,299.00</td><td class="n"></td><td><span class="pill ok">Matched</span></td></tr><tr><td>Nov 12</td><td>Software subscription</td><td>Software</td><td class="n">₱1,850.00</td><td class="n"></td><td><span class="pill ok">Matched</span></td></tr><tr><td>Nov 15</td><td>Client payment, Invoice 1002</td><td>Sales</td><td class="n"></td><td class="n">₱36,500.00</td><td><span class="pill ok">Matched</span></td></tr><tr><td>Nov 20</td><td>Transport reimbursement</td><td>Travel</td><td class="n">₱1,200.00</td><td class="n"></td><td><span class="pill warn">Receipt requested</span></td></tr><tr><td>Nov 27</td><td>Contractor payment</td><td>Professional fees</td><td class="n">₱12,000.00</td><td class="n"></td><td><span class="pill ok">Matched</span></td></tr></tbody>
+<tfoot><tr><td colspan="3">Totals</td><td class="n">₱20,799.00</td><td class="n">₱84,500.00</td><td></td></tr>
+<tr class="net"><td colspan="3">Net for the month</td><td class="n" colspan="2">₱63,701.00</td><td></td></tr></tfoot></table></div>
+<div class="doc-foot"><b>How this helps you</b>Your books stay current and ready for your accountant, with every entry checked against its receipt.</div></div><div class="doc" role="tabpanel" id="panel1" aria-labelledby="tab1" hidden>
+<div class="doc-head"><span class="doc-title">Payroll summary</span><span class="badge">Sample data</span></div>
+<div class="doc-body"><table class="tbl"><thead><tr><th>Employee</th><th class="n">Basic pay</th><th class="n">Overtime</th><th class="n">Deductions</th><th class="n">Net pay</th></tr></thead>
+<tbody><tr><td>Employee A</td><td class="n">₱15,000.00</td><td class="n">₱1,200.00</td><td class="n">₱1,650.00</td><td class="n strong">₱14,550.00</td></tr><tr><td>Employee B</td><td class="n">₱18,500.00</td><td class="n">₱0.00</td><td class="n">₱2,010.00</td><td class="n strong">₱16,490.00</td></tr><tr><td>Employee C</td><td class="n">₱12,000.00</td><td class="n">₱850.00</td><td class="n">₱1,310.00</td><td class="n strong">₱11,540.00</td></tr><tr><td>Employee D</td><td class="n">₱22,000.00</td><td class="n">₱2,400.00</td><td class="n">₱2,430.00</td><td class="n strong">₱21,970.00</td></tr></tbody><tfoot><tr><td>Total payroll</td><td class="n">₱67,500.00</td><td class="n">₱4,450.00</td><td class="n">₱7,400.00</td><td class="n">₱64,550.00</td></tr></tfoot></table></div>
+<div class="doc-foot"><b>How this helps you</b>Payroll records are organized and totaled before pay day, so approval takes minutes.</div></div><div class="doc" role="tabpanel" id="panel2" aria-labelledby="tab2" hidden>
+<div class="doc-head"><span class="doc-title">Month-end report</span><span class="badge">Sample data</span></div>
+<div class="doc-body"><div class="kpis"><div class="kpi"><small>Revenue</small><b>₱84,500.00</b></div><div class="kpi"><small>Expenses</small><b>₱20,799.00</b></div><div class="kpi hi"><small>Net income</small><b>₱63,701.00</b><span>75.4% of revenue</span></div></div>
+<h4 class="sub">Where the money went</h4><div class="bars"><div class="bar"><span class="bl">Professional fees</span><span class="bt"><i style="width:100.0%"></i></span><span class="bv">₱12,000.00</span></div><div class="bar"><span class="bl">Supplies</span><span class="bt"><i style="width:28.7%"></i></span><span class="bv">₱3,450.00</span></div><div class="bar"><span class="bl">Utilities</span><span class="bt"><i style="width:19.2%"></i></span><span class="bv">₱2,299.00</span></div><div class="bar"><span class="bl">Software</span><span class="bt"><i style="width:15.4%"></i></span><span class="bv">₱1,850.00</span></div><div class="bar"><span class="bl">Travel</span><span class="bt"><i style="width:10.0%"></i></span><span class="bv">₱1,200.00</span></div></div></div>
+<div class="doc-foot"><b>How this helps you</b>You see what came in, what went out and what is left, without opening a spreadsheet.</div></div><div class="doc" role="tabpanel" id="panel3" aria-labelledby="tab3" hidden>
+<div class="doc-head"><span class="doc-title">Invoice and receipt check</span><span class="badge">Sample data</span></div>
+<div class="doc-body"><div class="sumline"><span class="pill ok">3 matched</span><span class="pill warn">2 flagged</span><span class="muted">5 documents reviewed</span></div>
+<table class="tbl"><thead><tr><th>Invoice</th><th>Vendor</th><th class="n">Amount</th><th>Result</th></tr></thead><tbody><tr><td>INV-2041</td><td>Vendor A</td><td class="n">₱3,450.00</td><td><span class="pill ok">Matched</span></td></tr><tr><td>INV-2042</td><td>Vendor B</td><td class="n">₱2,299.00</td><td><span class="pill ok">Matched</span></td></tr><tr><td>INV-2043</td><td>Vendor C</td><td class="n">₱1,850.00</td><td><span class="pill ok">Matched</span></td></tr><tr><td>INV-2044</td><td>Vendor D</td><td class="n">₱1,200.00</td><td><span class="pill warn">Receipt requested</span></td></tr><tr><td>INV-2046</td><td>Vendor E</td><td class="n">₱5,400.00</td><td><span class="pill warn">Receipt shows ₱5,040.00, differs by ₱360.00</span></td></tr></tbody></table></div>
+<div class="doc-foot"><b>How this helps you</b>Missing receipts and wrong amounts are flagged early, while they are still easy to fix.</div></div>
+        <p class="swipe">Swipe the table sideways to see every column.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="experience">
   <div class="wrap">
     <span class="label" data-from="left">Experience</span>
     <h2 data-from="right">Years of careful, confidential work</h2>
@@ -432,7 +532,7 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
   </div>
 </section>
 
-<section class="sec services" id="tools">
+<section class="sec" id="tools">
   <div class="wrap">
     <span class="label" data-from="right">Tools</span>
     <h2 data-from="left">Already fluent in the tools you use</h2>
@@ -462,7 +562,7 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
   </div>
 </section>
 
-<section class="sec" id="process">
+<section class="sec services" id="process">
   <div class="wrap">
     <span class="label" data-from="left">Working together</span>
     <h2 data-from="right">Simple to start, easy to keep going</h2>
@@ -545,6 +645,34 @@ footer{background:var(--hero-bg);color:var(--hero-muted);font-size:.88rem;paddin
       }else fallback();
     });
   });
+})();
+</script>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.wtab')),panels=[].slice.call(document.querySelectorAll('.doc[role="tabpanel"]'));
+  function show(i,focus){
+    tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
+    panels.forEach(function(p,k){p.hidden=k!==i;});
+    if(focus)tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i,false)});
+    t.addEventListener('keydown',function(e){
+      var n=-1;
+      if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;
+      if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+tabs.length)%tabs.length;
+      if(n>-1){e.preventDefault();show(n,true);}
+    });
+  });
+  var bar=document.querySelector('.topbar'),tick=false;
+  function upd(){
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+    bar.style.setProperty('--p',p.toFixed(4));tick=false;
+  }
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});
+  window.addEventListener('resize',upd);upd();
 })();
 </script>
 </body>
